@@ -44,6 +44,7 @@
         "title": "Build after checkout",
         "mode": "auto",
         "beside": "investigate",
+        "task": "Build Apps and C++",
         "outcomes": {
           "built": {
             "to": "end",
