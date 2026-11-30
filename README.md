@@ -22,9 +22,14 @@ You need:
    ```
 
 4. In Včela choose your repositories folder (for example `C:\Repos`), then set the PAT in Settings.
+5. Add your projects with the title bar's **+** (Add project): it lists the folders of the repositories folder. A
+   project is a bare repository with worktrees (`<Repo>\Bare` plus `001`, `002`, …), a normal repository with one
+   checkout, whose branch a task switches, or a plain folder without git, where Claude works in the folder. Včela
+   lists nothing until you add a project.
 
 The app lands in `C:\ProgramData\Vcela\<version>`, with a **Včela** shortcut in the Start menu. Later versions come as
-in-app updates: Včela checks the latest release here, checks the zip's SHA-256 and reinstalls itself.
+in-app updates: Včela checks the latest release here when it starts and every three hours, checks the zip's SHA-256
+and reinstalls itself.
 
 ## The workflow
 
