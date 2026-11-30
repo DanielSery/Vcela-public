@@ -3,7 +3,7 @@
 Windows desktop app for working on Azure DevOps tasks with Claude Code sessions in reusable git worktrees. Claude runs
 under your IdeaClaude sandbox account (`<you>-claude`); git, builds, runs and Azure DevOps calls run as you.
 
-This repository holds the releases and the workflow files Včela runs. The app's source is private.
+This repository holds the releases. The app's source is private.
 
 ## Install
 
@@ -33,9 +33,7 @@ and reinstalls itself.
 
 ## The workflow
 
-[`workflows/`](workflows) holds the steps every task goes through: `default.json` for every project, and a file per
-project that does otherwise, such as `IdeaStatiCa.json`. Their format is in [workflows/README.md](workflows/README.md).
-
-To change it, use the **Vcela-public** project in Včela's sidebar (Clone it once): ask Claude in one of its worktrees,
-or open the title bar's **Workflow** and click **Edit**. Push the branch and open a PR here; once it is merged, the
-next release brings it to everyone.
+Each release ships the workflow every task goes through. To change yours, open the title bar's **Workflow** and click
+**Edit**: your changes go to `%APPDATA%\Vcela\workflows` and hold at once, in place of the shipped files of the same
+name; **Reset to shipped** takes the shipped one again. Claude can propose a change too (`vcela workflow propose`),
+which you apply there. The format is in `resources\app\workflows\README.md` of the install folder.
